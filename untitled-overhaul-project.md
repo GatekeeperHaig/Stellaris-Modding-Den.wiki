@@ -1,6 +1,6 @@
 The idea of this mod is to rework the way planets, resources, buildings and pops function in stellaris. 
 
-1. planet rework concept
+**Planet Rework Concept**
 In my view stellaris planets are quite boring. They are not distinctive enough and the player doesn't have meaningful choices. 
 
 (a) planet scaling: the idea here is to add a leveling/grading system for planets. The player might start the game on a pc_continental planet, but the planet will be of a specific grade, in this instance a range between 1-10, with 1-3, 7-10 being tied to specific civics. Assuming that the higher the number the better the planet is, 9-10 would be a gaia world or its equivalent and 1-2 a tomb world of some sort. 
@@ -16,4 +16,4 @@ In my view stellaris planets are quite boring. They are not distinctive enough a
 Research building will function the same - there will be 1-2 levels of lab structures that can be built anywhere + special resource labs (exo already adds 16 planetary special resources), but phsyics/society/engineering labs will only be buildable on that unique resource. these buildings will only produce 1 type of research each but they will amplify it as illustrated above. 
  The vanilla building tier system needs to be reworked a bit. One way to do it is to instead of scale resource production up, adj. bonuses are added to buildings that are tile restricted, or they may have triggered planet modifiers - very low values (0.005%-0.01% bonus, but accumualting). 
 
-2. 
+**Pop Rework Concept**
